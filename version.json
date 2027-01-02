@@ -1,6 +1,6 @@
 {
-  "minVersion": "1.4.0",
-  "latestVersion": "1.4.0",
+  "minVersion": "1.4.1",
+  "latestVersion": "1.4.1",
   "killSwitch": false,
   "downloadUrl": "https://discord.gg/alg",
   "message": "Your version is outdated. Download v1.4.0 from discord.gg/alg to continue."
